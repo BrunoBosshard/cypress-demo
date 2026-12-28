@@ -1,0 +1,31 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=995
+END=2340
+title=example tests basic test
+[CHAPTER]
+TIMEBASE=1/1000
+START=5010
+END=5630
+title=example tests check https://www.bing.com
+[CHAPTER]
+TIMEBASE=1/1000
+START=5562
+END=6254
+title=example tests check https://www.npmjs.com
+[CHAPTER]
+TIMEBASE=1/1000
+START=6696
+END=6981
+title=example tests check https://www.npmjs.comattempt 1
+[CHAPTER]
+TIMEBASE=1/1000
+START=7014
+END=7284
+title=example tests check https://www.npmjs.comattempt 2
+[CHAPTER]
+TIMEBASE=1/1000
+START=8401
+END=9877
+title=example tests check https://www.nuget.org
